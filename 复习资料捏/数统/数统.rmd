@@ -1,0 +1,17 @@
+---
+title: "统计作业"
+author: "YUAN"
+output:
+  pdf_document:
+    latex_engine: xelatex
+mainfont: Microsoft YaHei
+---
+
+## 第一部分
+
+这是中文测试。
+
+```{r}
+mean(c(1, 2, 3, 4, 5))
+sd(c(1, 2, 3, 4, 5))
+``` 
